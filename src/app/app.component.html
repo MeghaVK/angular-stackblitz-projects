@@ -1,0 +1,16 @@
+<div class="container">
+  <h2>Car Types</h2>
+  <ul>
+    <li
+      *ngFor="let car of carTypes; let i = index"
+      (click)="getModelsList(car)"
+    >
+      {{ car.type }}
+    </li>
+  </ul>
+  <ul *ngIf="carmodels.length > 0">
+    <li *ngFor="let modelsvalue of carmodels; let j = index">
+      {{ modelsvalue.model }}
+    </li>
+  </ul>
+</div>

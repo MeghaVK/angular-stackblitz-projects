@@ -1,0 +1,14 @@
+p {
+  font-family: Lato;
+}
+
+ul {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+li {
+  width: 100px;
+  list-style: none;
+  cursor: pointer;
+}
